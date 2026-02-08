@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Bhaskar Jha | Professional Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 60px 10%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .hero-text {
+      max-width: 550px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      color: #facc15;
+      letter-spacing: 1px;
+    }
+
+    .hero-text p {
+      margin: 15px 0;
+      color: #cbd5f5;
+    }
+
+    .profile-pic {
+      width: 400px;
+      height: 500px;
+      border-radius: 500;
+      overflow: hidden;
+      border: 4px solid #facc15;
+    }
+
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 32px;
+      background: linear-gradient(135deg, #facc15, #fde047);
+      color: #0f172a;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: 700;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(250,204,21,0.4);
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #facc15;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: #facc15;
+      margin-top: 8px;
+      border-radius: 2px;
+    }
+
+    .about p {
+      max-width: 800px;
+      color: #cbd5f5;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+      border-radius: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 26px rgba(0,0,0,0.4);
+    }
+
+    .achievements {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .achievement-card {
+      background: #1e293b;
+      border-radius: 15px;
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .achievement-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(0,0,0,0.45);
+    }
+
+    .achievement-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .achievement-card p {
+      padding: 12px;
+      font-size: 0.95rem;
+      color: #cbd5f5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 768px) {
+      header {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <div class="hero-text">
+      <h1>Hola, I'm Shubham Bhaskar Jha</h1>
+      <p>Spanish Process Executive with 3–4 years of experience, currently working in a corporate environment and consistently achieving company targets.</p>
+      <a href="#contact" class="btn">Let's Connect</a>
+    </div>
+
+    <!-- PROFILE PHOTO -->
+    <div class="profile-pic">
+      <img src="profile.jpeg" alt="Profile Photo" />
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Spanish Process Executive with 3–4 years of professional experience, currently working in a company that handles international clients.
+      My role focuses on communicating with Spanish-speaking customers, understanding their requirements, and achieving assigned targets within deadlines.
+      I have strong experience in client handling, sales support, and maintaining long-term customer relationships while following company processes.
+    </p>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-box">Spanish Language (Fluent)</div>
+      <div class="skill-box">Client Communication</div>
+      <div class="skill-box">Target Achievement</div>
+      <div class="skill-box">Sales & Lead Conversion</div>
+      <div class="skill-box">Customer Handling</div>
+      <div class="skill-box">Problem Resolution</div>
+      <div class="skill-box">Team Coordination</div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section>
+    <h2>Professional Experience</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Spanish Process Executive</h3>
+        <p><strong>Company:</strong> Your Company Name</p>
+        <p><strong>Experience:</strong> 3–4 Years</p>
+        <p>Handled Spanish-speaking international clients, achieved monthly targets, and contributed to team performance.</p>
+      </div>
+      <div class="project-card">
+        <h3>Target & Performance</h3>
+        <p>Consistently met or exceeded company targets through effective communication, follow-ups, and customer-focused solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section>
+    <h2>Achievements</h2>
+    <p style="color:#cbd5f5; max-width:800px;">These highlights showcase my professional milestones, performance recognition, and moments that reflect my contribution to the organization.</p>
+
+    <div class="achievements">
+      <div class="achievement-card">
+        <img id="img1" src="profile pic.jpeg" alt="Achievement 1">
+        <input type="file" accept="image/*" id="upload1" style="margin: 10px 0;">
+        <p>Best Performer Award for achieving monthly targets.</p>
+      </div>
+
+      <div class="achievement-card">
+        <img id="img2" src="achievement2.jpg" alt="Achievement 2">
+        <input type="file" accept="image/*" id="upload2" style="margin: 10px 0;">
+        <p>Recognition for handling international Spanish clients.</p>
+      </div>
+
+      <div class="achievement-card">
+        <img id="img3" src="achievement3.jpg" alt="Achievement 3">
+        <input type="file" accept="image/*" id="upload3" style="margin: 10px 0;">
+        <p>Certificate of excellence for consistent performance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      📧 <a href="mailto:yourmail@example.com?subject=Contact%20from%20Portfolio&body=Hello%20Shubham,%0A%0AI%20visited%20your%20portfolio and would like to connect with you.%0A%0ARegards," style="color:#facc15; text-decoration:none;">Send me an Email</a>
+    </p>
+    <p>
+      📸 <a href="https://www.instagram.com/shubham_kumar7838/" target="_blank" style="color:#facc15; text-decoration:none;">Connect on Instagram</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Shubham Bhaskar Jha. All rights reserved.</p>
+  </footer>
+
+  <script src="dom.js"></script>
+</body>
+</html>
